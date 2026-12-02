@@ -27,9 +27,9 @@
                                       "release_notes":  "تهيئة إصدار 4.30 قبل النشر."
                                   },
                       "ios":  {
-                                  "latest_version":  "4.30",
-                                  "build_number":  430,
-                                  "release_date":  "2026-10-21",
+                                  "latest_version":  "4.12",
+                                  "build_number":  412,
+                                  "release_date":  "2026-10-03",
                                   "mandatory":  false,
                                   "download_url":  "https://apps.apple.com/app/id6812847034"
                               }
