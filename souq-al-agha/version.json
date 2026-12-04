@@ -3,20 +3,20 @@
   "app_name": "Souq Al Agha",
   "app_id": "com.souq_al_agha.app",
   "channel": "stable",
-  "tag": "souq-v4.70",
-  "updated_at": "2026-12-03T05:07:24.990785Z",
+  "updated_at": "2026-12-04T10:39:44Z",
+  "tag": "souq-v4.80",
   "platforms": {
     "windows": {
-      "latest_version": "4.70",
-      "build_number": 470,
-      "release_date": "2026-12-03",
+      "latest_version": "4.80",
+      "build_number": 480,
+      "release_date": "2026-12-04",
       "mandatory": false,
       "minimum_supported_version": "4.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.70/SouqAlAgha_v4.70_12-03.exe",
-      "file_name": "SouqAlAgha_v4.70_12-03.exe",
-      "sha256": "172f475cb505bb0dc0f6ed9acddacebdc03ae03fdd623de619f84fd1c3da57cf",
-      "file_size_bytes": 22176679,
-      "release_notes": "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.80/SouqAlAgha_v4.80_12-04.exe",
+      "file_name": "SouqAlAgha_v4.80_12-04.exe",
+      "sha256": "775a1821c0ebf56374469fb748ff61281f8f80eda86cd3517cc26b762dd702e3",
+      "file_size_bytes": 21087850,
+      "release_notes": "إصدار 4.80: توحيد الجداول والواجهة، علامة مسح بكل خانة، الشغل بالكيبورد (Enter والأسهم) بالتحميل والطباعة وطلبات المندوبين، المواد اللي بيها رصيد أول بشاشات التحميل، ملخص الفاتورة الشاملة حسب التصنيف، وتصليح رسائل الخطأ ودمج الأسواق"
     },
     "android": {
       "latest_version": "4.70",
