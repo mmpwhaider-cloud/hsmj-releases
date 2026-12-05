@@ -3,20 +3,20 @@
   "app_name": "Souq Al Agha",
   "app_id": "com.souq_al_agha.app",
   "channel": "stable",
-  "updated_at": "2026-12-04T10:39:44Z",
-  "tag": "souq-v4.80",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "tag": "souq-v4.81",
   "platforms": {
     "windows": {
-      "latest_version": "4.80",
-      "build_number": 480,
-      "release_date": "2026-12-04",
+      "latest_version": "4.81",
+      "build_number": 481,
+      "release_date": "2026-12-06",
       "mandatory": false,
       "minimum_supported_version": "4.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.80/SouqAlAgha_v4.80_12-04.exe",
-      "file_name": "SouqAlAgha_v4.80_12-04.exe",
-      "sha256": "775a1821c0ebf56374469fb748ff61281f8f80eda86cd3517cc26b762dd702e3",
-      "file_size_bytes": 21087850,
-      "release_notes": "إصدار 4.80: توحيد الجداول والواجهة، علامة مسح بكل خانة، الشغل بالكيبورد (Enter والأسهم) بالتحميل والطباعة وطلبات المندوبين، المواد اللي بيها رصيد أول بشاشات التحميل، ملخص الفاتورة الشاملة حسب التصنيف، وتصليح رسائل الخطأ ودمج الأسواق"
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.81/SouqAlAgha_v4.81_12-06.exe",
+      "file_name": "SouqAlAgha_v4.81_12-06.exe",
+      "sha256": "f3d60e4ddd4826c854b66b66d6192ecd5ccc08dbae15f9f164d7ddb258099d87",
+      "file_size_bytes": 19031835,
+      "release_notes": "إصدار 4.81: تحديثات وإصلاحات داخلية"
     },
     "android": {
       "latest_version": "4.70",
