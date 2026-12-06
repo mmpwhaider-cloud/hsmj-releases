@@ -3,19 +3,19 @@
   "app_name": "Souq Al Agha",
   "app_id": "com.souq_al_agha.app",
   "channel": "stable",
-  "updated_at": "2026-12-06T00:00:00Z",
-  "tag": "souq-v4.81",
+  "updated_at": "2026-12-06T14:13:26Z",
+  "tag": "souq-v4.82",
   "platforms": {
     "windows": {
-      "latest_version": "4.81",
-      "build_number": 481,
+      "latest_version": "4.82",
+      "build_number": 482,
       "release_date": "2026-12-06",
       "mandatory": false,
       "minimum_supported_version": "4.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.81/SouqAlAgha_v4.81_12-06.exe",
-      "file_name": "SouqAlAgha_v4.81_12-06.exe",
-      "sha256": "f3d60e4ddd4826c854b66b66d6192ecd5ccc08dbae15f9f164d7ddb258099d87",
-      "file_size_bytes": 19031835,
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.82/SouqAlAgha_v4.82_12-06.exe",
+      "file_name": "SouqAlAgha_v4.82_12-06.exe",
+      "sha256": "0267d5731fff8d9a877f254d861ca57e48a1201bcdcd8e23b1871dee0fc713e8",
+      "file_size_bytes": 21112067,
       "release_notes": "إصدار 4.81: تحديثات وإصلاحات داخلية"
     },
     "android": {
