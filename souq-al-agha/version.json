@@ -1,38 +1,38 @@
 {
-  "schema": 2,
-  "app_name": "Souq Al Agha",
-  "app_id": "com.souq_al_agha.app",
-  "channel": "stable",
-  "updated_at": "2026-12-06T14:13:26Z",
-  "tag": "souq-v4.82",
-  "platforms": {
-    "windows": {
-      "latest_version": "4.82",
-      "build_number": 482,
-      "release_date": "2026-12-06",
-      "mandatory": false,
-      "minimum_supported_version": "4.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.82/SouqAlAgha_v4.82_12-06.exe",
-      "file_name": "SouqAlAgha_v4.82_12-06.exe",
-      "sha256": "0267d5731fff8d9a877f254d861ca57e48a1201bcdcd8e23b1871dee0fc713e8",
-      "file_size_bytes": 21112067,
-      "release_notes": "إصدار 4.81: تحديثات وإصلاحات داخلية"
-    },
-    "android": {
-      "latest_version": "4.70",
-      "build_number": 470,
-      "release_date": "2026-12-03",
-      "mandatory": false,
-      "download_url": "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
-      "release_notes": "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
-    },
-    "ios": {
-      "latest_version": "4.70",
-      "build_number": 470,
-      "release_date": "2026-12-03",
-      "mandatory": false,
-      "download_url": "https://apps.apple.com/app/id6812847034",
-      "release_notes": "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
-    }
-  }
+    "schema":  2,
+    "app_name":  "Souq Al Agha",
+    "app_id":  "com.souq_al_agha.app",
+    "channel":  "stable",
+    "updated_at":  "2026-12-10T06:43:27Z",
+    "tag":  "souq-v4.83",
+    "platforms":  {
+                      "windows":  {
+                                      "latest_version":  "4.83",
+                                      "build_number":  483,
+                                      "release_date":  "2026-12-10",
+                                      "mandatory":  false,
+                                      "minimum_supported_version":  "4.0",
+                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.83/SouqAlAgha_v4.83_12-10.exe",
+                                      "file_name":  "SouqAlAgha_v4.83_12-10.exe",
+                                      "sha256":  "ba03e2023885c982ded897bda9b0f294849f2da1a340626bf1b54e305a377e04",
+                                      "file_size_bytes":  21205532,
+                                      "release_notes":  "إصدار 4.83: بدل الطعام بس بمحاسبة المندوب مع أزرار مبالغ جاهزة، السواق بالمصاريف وتاريخ المصروف، توحيد شكل الوقت، حفظ PDF، وإصلاح وكوع بعض النوافذ"
+                                  },
+                      "android":  {
+                                      "latest_version":  "4.70",
+                                      "build_number":  470,
+                                      "release_date":  "2026-12-03",
+                                      "mandatory":  false,
+                                      "download_url":  "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
+                                      "release_notes":  "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
+                                  },
+                      "ios":  {
+                                  "latest_version":  "4.70",
+                                  "build_number":  470,
+                                  "release_date":  "2026-12-03",
+                                  "mandatory":  false,
+                                  "download_url":  "https://apps.apple.com/app/id6812847034",
+                                  "release_notes":  "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
+                              }
+                  }
 }
