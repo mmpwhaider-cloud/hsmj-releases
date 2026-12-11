@@ -3,20 +3,20 @@
     "app_name":  "Souq Al Agha",
     "app_id":  "com.souq_al_agha.app",
     "channel":  "stable",
-    "updated_at":  "2026-12-10T06:43:27Z",
-    "tag":  "souq-v4.83",
+    "updated_at":  "2026-12-11T22:12:56Z",
+    "tag":  "souq-v4.84",
     "platforms":  {
                       "windows":  {
-                                      "latest_version":  "4.83",
-                                      "build_number":  483,
-                                      "release_date":  "2026-12-10",
+                                      "latest_version":  "4.84",
+                                      "build_number":  484,
+                                      "release_date":  "2026-12-12",
                                       "mandatory":  false,
                                       "minimum_supported_version":  "4.0",
-                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.83/SouqAlAgha_v4.83_12-10.exe",
-                                      "file_name":  "SouqAlAgha_v4.83_12-10.exe",
-                                      "sha256":  "ba03e2023885c982ded897bda9b0f294849f2da1a340626bf1b54e305a377e04",
-                                      "file_size_bytes":  21205532,
-                                      "release_notes":  "إصدار 4.83: بدل الطعام بس بمحاسبة المندوب مع أزرار مبالغ جاهزة، السواق بالمصاريف وتاريخ المصروف، توحيد شكل الوقت، حفظ PDF، وإصلاح وكوع بعض النوافذ"
+                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.84/SouqAlAgha_v4.84_12-12.exe",
+                                      "file_name":  "SouqAlAgha_v4.84_12-12.exe",
+                                      "sha256":  "5d33fe039863260800aa910f2fa53f9d2610b868324366fc4c994c4252285e9f",
+                                      "file_size_bytes":  21297510,
+                                      "release_notes":  "إصدار 4.84: توحيد الصلاحيات وحماية المالك الأساسي وجاهزية المجهّزين، سجل مشتريات وفواتير الأسواق والمندوبين مع الطباعة المتقدمة، تمييز أيقونة السجل، وفرز وتصنيف الأسواق حسب عدد الفواتير والمشتريات مباشرة داخل إدارة الأسواق"
                                   },
                       "android":  {
                                       "latest_version":  "4.70",
