@@ -3,20 +3,20 @@
     "app_name":  "Souq Al Agha",
     "app_id":  "com.souq_al_agha.app",
     "channel":  "stable",
-    "updated_at":  "2026-12-11T22:12:56Z",
-    "tag":  "souq-v4.84",
+    "updated_at":  "2026-12-12T19:44:53Z",
+    "tag":  "souq-v4.85",
     "platforms":  {
                       "windows":  {
-                                      "latest_version":  "4.84",
-                                      "build_number":  484,
+                                      "latest_version":  "4.85",
+                                      "build_number":  485,
                                       "release_date":  "2026-12-12",
                                       "mandatory":  false,
                                       "minimum_supported_version":  "4.0",
-                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.84/SouqAlAgha_v4.84_12-12.exe",
-                                      "file_name":  "SouqAlAgha_v4.84_12-12.exe",
-                                      "sha256":  "5d33fe039863260800aa910f2fa53f9d2610b868324366fc4c994c4252285e9f",
-                                      "file_size_bytes":  21297510,
-                                      "release_notes":  "إصدار 4.84: توحيد الصلاحيات وحماية المالك الأساسي وجاهزية المجهّزين، سجل مشتريات وفواتير الأسواق والمندوبين مع الطباعة المتقدمة، تمييز أيقونة السجل، وفرز وتصنيف الأسواق حسب عدد الفواتير والمشتريات مباشرة داخل إدارة الأسواق"
+                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.85/SouqAlAgha_v4.85_12-12.exe",
+                                      "file_name":  "SouqAlAgha_v4.85_12-12.exe",
+                                      "sha256":  "758b1817ffd7257c2bb54ae43fad929a1dc4f033afe188a0fc2d5846313f3fe3",
+                                      "file_size_bytes":  21239828,
+                                      "release_notes":  "إصدار 4.85: تحسينات استقرار شاملة لنسخة ويندوز تشمل الإصلاح الذاتي لكاش الأسواق وعمود المدينة، حماية الكتابة عند امتلاء القرص أو قفل القاعدة، معالجة أخطاء ما قبل تسجيل الدخول ومناطق التشغيل، وتصفية أخطاء الشبكة العابرة"
                                   },
                       "android":  {
                                       "latest_version":  "4.70",
