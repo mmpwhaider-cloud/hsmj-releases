@@ -3,20 +3,20 @@
     "app_name":  "Souq Al Agha",
     "app_id":  "com.souq_al_agha.app",
     "channel":  "stable",
-    "updated_at":  "2026-12-12T19:44:53Z",
-    "tag":  "souq-v4.85",
+    "updated_at":  "2026-12-13T21:39:24Z",
+    "tag":  "souq-v4.90",
     "platforms":  {
                       "windows":  {
-                                      "latest_version":  "4.85",
-                                      "build_number":  485,
-                                      "release_date":  "2026-12-12",
+                                      "latest_version":  "4.90",
+                                      "build_number":  490,
+                                      "release_date":  "2026-12-14",
                                       "mandatory":  false,
                                       "minimum_supported_version":  "4.0",
-                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.85/SouqAlAgha_v4.85_12-12.exe",
-                                      "file_name":  "SouqAlAgha_v4.85_12-12.exe",
-                                      "sha256":  "758b1817ffd7257c2bb54ae43fad929a1dc4f033afe188a0fc2d5846313f3fe3",
-                                      "file_size_bytes":  21239828,
-                                      "release_notes":  "إصدار 4.85: تحسينات استقرار شاملة لنسخة ويندوز تشمل الإصلاح الذاتي لكاش الأسواق وعمود المدينة، حماية الكتابة عند امتلاء القرص أو قفل القاعدة، معالجة أخطاء ما قبل تسجيل الدخول ومناطق التشغيل، وتصفية أخطاء الشبكة العابرة"
+                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.90/SouqAlAgha_v4.90_12-14.exe",
+                                      "file_name":  "SouqAlAgha_v4.90_12-14.exe",
+                                      "sha256":  "b8c0625f4ad686201b297083f0e7b2af15b01e3f71300cfe69670a01e3479ed9",
+                                      "file_size_bytes":  21289353,
+                                      "release_notes":  "إصدار 4.90: إصلاح عرض جدول تفريغ السيارات، إلغاء إلزامية ملاحظات المصاريف وإضافة صور وصولات المصاريف بضغط تلقائي ذكي، إيقاف انهيار فحص الإنترنت على ويندوز، حماية القوائم والرسوم البيانية، تقليل استهلاك الذاكرة وتحسين سرعة الطباعة على الموبايل، وتوحيد صلاحيات مركز الإرسال والتحديث اليومي"
                                   },
                       "android":  {
                                       "latest_version":  "4.70",
