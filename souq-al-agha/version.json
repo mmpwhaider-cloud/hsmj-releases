@@ -3,20 +3,20 @@
     "app_name":  "Souq Al Agha",
     "app_id":  "com.souq_al_agha.app",
     "channel":  "stable",
-    "updated_at":  "2026-12-18T08:41:58Z",
-    "tag":  "souq-v4.92",
+    "updated_at":  "2026-12-18T10:38:45Z",
+    "tag":  "souq-v4.93",
     "platforms":  {
                       "windows":  {
-                                      "latest_version":  "4.92",
-                                      "build_number":  492,
+                                      "latest_version":  "4.93",
+                                      "build_number":  493,
                                       "release_date":  "2026-12-18",
                                       "mandatory":  false,
                                       "minimum_supported_version":  "4.0",
-                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.92/SouqAlAgha_v4.92_12-18.exe",
-                                      "file_name":  "SouqAlAgha_v4.92_12-18.exe",
-                                      "sha256":  "befe9ffd7ddc98d106de6970693bcbc6273da2a15bd9fa102807bb54e70fa5f0",
-                                      "file_size_bytes":  21334690,
-                                      "release_notes":  "إصدار 4.92: إضافة البيع المباشر للمدراء والمجهّزين بتصميم واسع ومرتّب مع عرض اسم البائع واختيار تاريخ الفاتورة وتنبيه المخزون الناقص، دعم إرفاق أكثر من صورة وملفات PDF للمصاريف، وتتبع نوع الجهاز وإصدار التطبيق في لوحة الإدارة"
+                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.93/SouqAlAgha_v4.93_12-18.exe",
+                                      "file_name":  "SouqAlAgha_v4.93_12-18.exe",
+                                      "sha256":  "fe59bd79403db6d198360eeda0e2d6caba6f202fc1b2ce34b3c0ac8a7d241e25",
+                                      "file_size_bytes":  21378056,
+                                      "release_notes":  "إصدار 4.93: فلترة متطورة للفواتير والتقارير ومركز الطباعة ومبيعات المندوبين (الكل / المندوبين / المدراء / المجهّزين مع التحديد المتعدد والفردي)، إضافة طباعة تقارير المبيعات للمدراء والمجهّزين بورق A4/A5 والرول الحراري 80 و58 ملم، وفصل مبيعات الإدارة المباشرة بوضوح في مطابقة المحاسبة"
                                   },
                       "android":  {
                                       "latest_version":  "4.70",
