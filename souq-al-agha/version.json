@@ -3,20 +3,20 @@
     "app_name":  "Souq Al Agha",
     "app_id":  "com.souq_al_agha.app",
     "channel":  "stable",
-    "updated_at":  "2026-12-13T21:39:24Z",
-    "tag":  "souq-v4.90",
+    "updated_at":  "2026-12-18T08:41:58Z",
+    "tag":  "souq-v4.92",
     "platforms":  {
                       "windows":  {
-                                      "latest_version":  "4.90",
-                                      "build_number":  490,
-                                      "release_date":  "2026-12-14",
+                                      "latest_version":  "4.92",
+                                      "build_number":  492,
+                                      "release_date":  "2026-12-18",
                                       "mandatory":  false,
                                       "minimum_supported_version":  "4.0",
-                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.90/SouqAlAgha_v4.90_12-14.exe",
-                                      "file_name":  "SouqAlAgha_v4.90_12-14.exe",
-                                      "sha256":  "b8c0625f4ad686201b297083f0e7b2af15b01e3f71300cfe69670a01e3479ed9",
-                                      "file_size_bytes":  21289353,
-                                      "release_notes":  "إصدار 4.90: إصلاح عرض جدول تفريغ السيارات، إلغاء إلزامية ملاحظات المصاريف وإضافة صور وصولات المصاريف بضغط تلقائي ذكي، إيقاف انهيار فحص الإنترنت على ويندوز، حماية القوائم والرسوم البيانية، تقليل استهلاك الذاكرة وتحسين سرعة الطباعة على الموبايل، وتوحيد صلاحيات مركز الإرسال والتحديث اليومي"
+                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.92/SouqAlAgha_v4.92_12-18.exe",
+                                      "file_name":  "SouqAlAgha_v4.92_12-18.exe",
+                                      "sha256":  "befe9ffd7ddc98d106de6970693bcbc6273da2a15bd9fa102807bb54e70fa5f0",
+                                      "file_size_bytes":  21334690,
+                                      "release_notes":  "إصدار 4.92: إضافة البيع المباشر للمدراء والمجهّزين بتصميم واسع ومرتّب مع عرض اسم البائع واختيار تاريخ الفاتورة وتنبيه المخزون الناقص، دعم إرفاق أكثر من صورة وملفات PDF للمصاريف، وتتبع نوع الجهاز وإصدار التطبيق في لوحة الإدارة"
                                   },
                       "android":  {
                                       "latest_version":  "4.70",
