@@ -1,38 +1,38 @@
 {
-    "schema":  2,
-    "app_name":  "Souq Al Agha",
-    "app_id":  "com.souq_al_agha.app",
-    "channel":  "stable",
-    "updated_at":  "2026-12-18T10:38:45Z",
-    "tag":  "souq-v4.93",
-    "platforms":  {
-                      "windows":  {
-                                      "latest_version":  "4.93",
-                                      "build_number":  493,
-                                      "release_date":  "2026-12-18",
-                                      "mandatory":  false,
-                                      "minimum_supported_version":  "4.0",
-                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.93/SouqAlAgha_v4.93_12-18.exe",
-                                      "file_name":  "SouqAlAgha_v4.93_12-18.exe",
-                                      "sha256":  "fe59bd79403db6d198360eeda0e2d6caba6f202fc1b2ce34b3c0ac8a7d241e25",
-                                      "file_size_bytes":  21378056,
-                                      "release_notes":  "إصدار 4.93: فلترة متطورة للفواتير والتقارير ومركز الطباعة ومبيعات المندوبين (الكل / المندوبين / المدراء / المجهّزين مع التحديد المتعدد والفردي)، إضافة طباعة تقارير المبيعات للمدراء والمجهّزين بورق A4/A5 والرول الحراري 80 و58 ملم، وفصل مبيعات الإدارة المباشرة بوضوح في مطابقة المحاسبة"
-                                  },
-                      "android":  {
-                                      "latest_version":  "4.70",
-                                      "build_number":  470,
-                                      "release_date":  "2026-12-03",
-                                      "mandatory":  false,
-                                      "download_url":  "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
-                                      "release_notes":  "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
-                                  },
-                      "ios":  {
-                                  "latest_version":  "4.70",
-                                  "build_number":  470,
-                                  "release_date":  "2026-12-03",
-                                  "mandatory":  false,
-                                  "download_url":  "https://apps.apple.com/app/id6812847034",
-                                  "release_notes":  "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
-                              }
-                  }
+  "schema": 2,
+  "app_name": "Souq Al Agha",
+  "app_id": "com.souq_al_agha.app",
+  "channel": "stable",
+  "updated_at": "2026-12-19T14:54:06Z",
+  "tag": "souq-v4.95",
+  "platforms": {
+    "windows": {
+      "latest_version": "4.95",
+      "build_number": 495,
+      "release_date": "2026-12-19",
+      "mandatory": false,
+      "minimum_supported_version": "4.0",
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.95/SouqAlAgha_v4.95_12-19.exe",
+      "file_name": "SouqAlAgha_v4.95_12-19.exe",
+      "sha256": "02549aed8c0f7fe5f5be82bf3bb75f61f01575d65a2f2ab09defcf343a2acd93",
+      "file_size_bytes": 21407873,
+      "release_notes": "إصدار 4.95 للويندوز يضيف تقرير نهاية اليوم، ويوضّح صلاحيات المجهّزين وأسباب تعذّر التحميل الفردي والسريع. يعرض المواد الناقصة ويحفظ مسودة التحميل لتصحيح الكميات وإعادة التأكيد."
+    },
+    "android": {
+      "latest_version": "4.70",
+      "build_number": 470,
+      "release_date": "2026-12-03",
+      "mandatory": false,
+      "download_url": "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
+      "release_notes": "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
+    },
+    "ios": {
+      "latest_version": "4.70",
+      "build_number": 470,
+      "release_date": "2026-12-03",
+      "mandatory": false,
+      "download_url": "https://apps.apple.com/app/id6812847034",
+      "release_notes": "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
+    }
+  }
 }
