@@ -1,38 +1,38 @@
 {
-  "schema": 2,
-  "app_name": "Souq Al Agha",
-  "app_id": "com.souq_al_agha.app",
-  "channel": "stable",
-  "updated_at": "2026-12-19T14:54:06Z",
-  "tag": "souq-v4.95",
-  "platforms": {
-    "windows": {
-      "latest_version": "4.95",
-      "build_number": 495,
-      "release_date": "2026-12-19",
-      "mandatory": false,
-      "minimum_supported_version": "4.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.95/SouqAlAgha_v4.95_12-19.exe",
-      "file_name": "SouqAlAgha_v4.95_12-19.exe",
-      "sha256": "02549aed8c0f7fe5f5be82bf3bb75f61f01575d65a2f2ab09defcf343a2acd93",
-      "file_size_bytes": 21407873,
-      "release_notes": "إصدار 4.95 للويندوز يضيف تقرير نهاية اليوم، ويوضّح صلاحيات المجهّزين وأسباب تعذّر التحميل الفردي والسريع. يعرض المواد الناقصة ويحفظ مسودة التحميل لتصحيح الكميات وإعادة التأكيد."
-    },
-    "android": {
-      "latest_version": "4.70",
-      "build_number": 470,
-      "release_date": "2026-12-03",
-      "mandatory": false,
-      "download_url": "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
-      "release_notes": "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
-    },
-    "ios": {
-      "latest_version": "4.70",
-      "build_number": 470,
-      "release_date": "2026-12-03",
-      "mandatory": false,
-      "download_url": "https://apps.apple.com/app/id6812847034",
-      "release_notes": "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
-    }
-  }
+    "schema":  2,
+    "app_name":  "Souq Al Agha",
+    "app_id":  "com.souq_al_agha.app",
+    "channel":  "stable",
+    "updated_at":  "2026-12-20T12:50:55Z",
+    "tag":  "souq-v4.96",
+    "platforms":  {
+                      "windows":  {
+                                      "latest_version":  "4.96",
+                                      "build_number":  496,
+                                      "release_date":  "2026-12-20",
+                                      "mandatory":  false,
+                                      "minimum_supported_version":  "4.0",
+                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.96/SouqAlAgha_v4.96_12-20.exe",
+                                      "file_name":  "SouqAlAgha_v4.96_12-20.exe",
+                                      "sha256":  "f886d4d096d89bbdb429eb6ceeca3f42da9c9385293a75c0521810f1dca4d32a",
+                                      "file_size_bytes":  21398819,
+                                      "release_notes":  "إصدار 4.96 للويندوز: توحيد وتنظيم طباعة الفواتير والتقارير، خيار تصفية وتجميع المواد حسب التصنيف، تحسين المعاينة والورق الحراري، وإظهار رقم الإصدار وتاريخه أسفل الشريط الجانبي."
+                                  },
+                      "android":  {
+                                      "latest_version":  "4.90",
+                                      "build_number":  490,
+                                      "release_date":  "2026-12-14",
+                                      "mandatory":  false,
+                                      "download_url":  "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
+                                      "release_notes":  "إصدار 4.90 لدعم طلبات الأسواق وتحسين عمل المندوب والفواتير."
+                                  },
+                      "ios":  {
+                                  "latest_version":  "4.70",
+                                  "build_number":  470,
+                                  "release_date":  "2026-12-03",
+                                  "mandatory":  false,
+                                  "download_url":  "https://apps.apple.com/app/id6812847034",
+                                  "release_notes":  "إصدار 4.70: تثبيت التحميل والتفريغ والبيع النقدي وتوقيت بغداد وفواتير التلكرام A4 ومنع إنذارات التحديث الكاذبة"
+                              }
+                  }
 }
