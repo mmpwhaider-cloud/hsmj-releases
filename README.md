@@ -8,8 +8,11 @@ Each product has **its own folder**. Do not mix app files at the repo root.
 |--------|---------|------------|
 | `bab-erp/` | Bab ERP | `bab-v*` |
 | `souq-al-agha/` | Souq Al Agha | `souq-v*` |
+| `souq-al-agha-desktop/` | Souq Al-Agha Desktop | `desktop-v*` |
+| `alagha-wholesale/` | جملة الآغا AlAgha Wholesale (Windows; Android is Play Store only) | `alagha-v*` |
 | `bab-al-agha-hr/` | باب الاغا HR (privacy + support pages; Android Play Store, iOS App Store unlisted) | - |
 | `sarfly/` | صرفلي Sarfly (privacy, account deletion, support pages; free & ad-free) | - |
+| `hisabe/` | Hisabe (privacy + support pages) | - |
 
 ## Rules
 
