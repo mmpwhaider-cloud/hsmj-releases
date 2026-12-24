@@ -4,7 +4,36 @@
   "app_display_name": "جملة الآغا",
   "app_id": "com.alaghawholesale.app",
   "channel": "stable",
-  "updated_at": "2026-12-24T14:15:00Z",
-  "tag": "",
-  "platforms": {}
+  "updated_at": "2026-12-24T18:50:22Z",
+  "tag": "alagha-v1.1",
+  "platforms": {
+    "windows": {
+      "latest_version": "1.1",
+      "build_number": 101,
+      "release_date": "2026-12-24",
+      "mandatory": false,
+      "minimum_supported_version": "1.0",
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/alagha-v1.1/AlAghaWholesale_v1.1_12-24.exe",
+      "file_name": "AlAghaWholesale_v1.1_12-24.exe",
+      "sha256": "e1ddaed0b1040093071f98ced8a6e5659feb55d30ec47e93d47e0196923a017f",
+      "file_size_bytes": 23176478,
+      "release_notes": "أول إصدار من جملة الآغا لحاسبات الشركة."
+    },
+    "android": {
+      "latest_version": "1.0",
+      "build_number": 100,
+      "release_date": "2026-12-21",
+      "mandatory": false,
+      "download_url": "",
+      "release_notes": ""
+    },
+    "ios": {
+      "latest_version": "1.0",
+      "build_number": 100,
+      "release_date": "2026-12-21",
+      "mandatory": false,
+      "download_url": "",
+      "release_notes": ""
+    }
+  }
 }
