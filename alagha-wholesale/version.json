@@ -4,20 +4,20 @@
   "app_display_name": "جملة الآغا",
   "app_id": "com.alaghawholesale.app",
   "channel": "stable",
-  "updated_at": "2026-12-24T18:50:22Z",
-  "tag": "alagha-v1.1",
+  "updated_at": "2026-12-24T19:02:00Z",
+  "tag": "alagha-v1.2",
   "platforms": {
     "windows": {
-      "latest_version": "1.1",
-      "build_number": 101,
+      "latest_version": "1.2",
+      "build_number": 102,
       "release_date": "2026-12-24",
       "mandatory": false,
       "minimum_supported_version": "1.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/alagha-v1.1/AlAghaWholesale_v1.1_12-24.exe",
-      "file_name": "AlAghaWholesale_v1.1_12-24.exe",
-      "sha256": "e1ddaed0b1040093071f98ced8a6e5659feb55d30ec47e93d47e0196923a017f",
-      "file_size_bytes": 23176478,
-      "release_notes": "أول إصدار من جملة الآغا لحاسبات الشركة."
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/alagha-v1.2/AlAghaWholesale_v1.2_12-24.exe",
+      "file_name": "AlAghaWholesale_v1.2_12-24.exe",
+      "sha256": "e61c8b24fad7762a4bb1ce5d7bdf3e16a7b3b9e0d819349f825c0c5176caafe7",
+      "file_size_bytes": 23177378,
+      "release_notes": "تحديث تجريبي للتأكد من وصول التحديثات لحاسبات الشركة."
     },
     "android": {
       "latest_version": "1.0",
