@@ -4,28 +4,28 @@
   "app_display_name": "جملة الآغا",
   "app_id": "com.alaghawholesale.app",
   "channel": "stable",
-  "updated_at": "2026-12-24T19:02:00Z",
-  "tag": "alagha-v1.2",
+  "updated_at": "2026-12-25T08:31:28Z",
+  "tag": "alagha-v1.3",
   "platforms": {
     "windows": {
-      "latest_version": "1.2",
-      "build_number": 102,
-      "release_date": "2026-12-24",
+      "latest_version": "1.3",
+      "build_number": 103,
+      "release_date": "2026-12-25",
       "mandatory": false,
       "minimum_supported_version": "1.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/alagha-v1.2/AlAghaWholesale_v1.2_12-24.exe",
-      "file_name": "AlAghaWholesale_v1.2_12-24.exe",
-      "sha256": "e61c8b24fad7762a4bb1ce5d7bdf3e16a7b3b9e0d819349f825c0c5176caafe7",
-      "file_size_bytes": 23177378,
-      "release_notes": "تحديث تجريبي للتأكد من وصول التحديثات لحاسبات الشركة."
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/alagha-v1.3/AlAghaWholesale_v1.3_12-25.exe",
+      "file_name": "AlAghaWholesale_v1.3_12-25.exe",
+      "sha256": "8087753c1e98754f973117acff408fc337c373eebb6a3537c78c9786f136c49a",
+      "file_size_bytes": 23191898,
+      "release_notes": "زر خروج واضح لكل المستخدمين، والفواتير غير المرسلة ما تنمسح بالخروج. الفواتير والتقارير والكشوف والطباعة تشمل كل النتائج مو أول صفحة. صور المواد تظهر. تصليح البحث عن الزبون وتحديث البرنامج."
     },
     "android": {
-      "latest_version": "1.0",
-      "build_number": 100,
-      "release_date": "2026-12-21",
+      "latest_version": "1.3",
+      "build_number": 103,
+      "release_date": "2026-12-25",
       "mandatory": false,
-      "download_url": "",
-      "release_notes": ""
+      "download_url": "https://play.google.com/store/apps/details?id=com.alaghawholesale.app",
+      "release_notes": "زر خروج واضح لكل المستخدمين، والفواتير غير المرسلة ما تنمسح بالخروج. الفواتير والتقارير والكشوف والطباعة تشمل كل النتائج مو أول صفحة. صور المواد تظهر. تصليح البحث عن الزبون وتحديث البرنامج."
     },
     "ios": {
       "latest_version": "1.0",
