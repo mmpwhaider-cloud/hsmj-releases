@@ -3,19 +3,19 @@
   "app_name": "Souq Al Agha",
   "app_id": "com.souq_al_agha.app",
   "channel": "stable",
-  "updated_at": "2026-12-22T07:24:31Z",
-  "tag": "souq-v4.98",
+  "updated_at": "2026-12-26T19:32:52Z",
+  "tag": "souq-v5.0",
   "platforms": {
     "windows": {
-      "latest_version": "4.98",
-      "build_number": 498,
-      "release_date": "2026-12-22",
+      "latest_version": "5.0",
+      "build_number": 500,
+      "release_date": "2026-12-26",
       "mandatory": false,
       "minimum_supported_version": "4.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v4.98/SouqAlAgha_v4.98_12-22.exe",
-      "file_name": "SouqAlAgha_v4.98_12-22.exe",
-      "sha256": "9a41303e6e646b543c8f42c90b875a2e69522438b5f114dc8cd153ba60ad17e5",
-      "file_size_bytes": 21429886,
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v5.0/SouqAlAgha_v5.0_12-26.exe",
+      "file_name": "SouqAlAgha_v5.0_12-26.exe",
+      "sha256": "b5d89126255f70e3e7e2b20f4fbb254016833a329e8f099af2f54ce53e0d3a82",
+      "file_size_bytes": 21474855,
       "release_notes": null
     },
     "android": {
