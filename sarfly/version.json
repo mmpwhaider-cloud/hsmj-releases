@@ -1,0 +1,14 @@
+{
+  "android": {
+    "latestBuild": 404,
+    "latestVersion": "4.4.0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.sarfly.sarfly"
+  },
+  "ios": {
+    "latestBuild": 404,
+    "latestVersion": "4.4.0",
+    "storeUrl": "https://apps.apple.com/app/id6849333447"
+  },
+  "releaseNotesAr": "واجهة محدثة، قائمة عملات موحدة، ترتيب وتثبيت العملات، وعرض المبالغ كاملة.",
+  "releaseNotesEn": "Updated interface, unified currency list, reorder and pin currencies, and full amount display."
+}
