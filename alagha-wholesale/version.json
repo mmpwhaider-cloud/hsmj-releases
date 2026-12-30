@@ -4,20 +4,20 @@
   "app_display_name": "جملة الآغا",
   "app_id": "com.alaghawholesale.app",
   "channel": "stable",
-  "updated_at": "2026-12-25T08:31:28Z",
-  "tag": "alagha-v1.3",
+  "updated_at": "2026-12-30T18:37:52Z",
+  "tag": "alagha-v1.5",
   "platforms": {
     "windows": {
-      "latest_version": "1.3",
-      "build_number": 103,
-      "release_date": "2026-12-25",
+      "latest_version": "1.5",
+      "build_number": 105,
+      "release_date": "2026-12-30",
       "mandatory": false,
       "minimum_supported_version": "1.0",
-      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/alagha-v1.3/AlAghaWholesale_v1.3_12-25.exe",
-      "file_name": "AlAghaWholesale_v1.3_12-25.exe",
-      "sha256": "8087753c1e98754f973117acff408fc337c373eebb6a3537c78c9786f136c49a",
-      "file_size_bytes": 23191898,
-      "release_notes": "زر خروج واضح لكل المستخدمين، والفواتير غير المرسلة ما تنمسح بالخروج. الفواتير والتقارير والكشوف والطباعة تشمل كل النتائج مو أول صفحة. صور المواد تظهر. تصليح البحث عن الزبون وتحديث البرنامج."
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/alagha-v1.5/AlAghaWholesale_v1.5_12-30.exe",
+      "file_name": "AlAghaWholesale_v1.5_12-30.exe",
+      "sha256": "56e6bcca8fa135a517a07eac2ceb1b83d187dcbb25891ba13fe841096e6e2efc",
+      "file_size_bytes": 23204101,
+      "release_notes": "فاتورة المجهّز تنحفظ بسعر الوصل حتى لو تغيّر السعر بعدها. صور المواد تظهر كاملة بدون قص. شريط علوي ينبّهك من ينزل تحديث جديد. أجهزة كل مستخدم تظهر بنافذته، وتجميد المستخدم يوقف أجهزته وصلاحياته. تصليحات بالطباعة وتعديل المواد والبيع المباشر."
     },
     "android": {
       "latest_version": "1.3",
