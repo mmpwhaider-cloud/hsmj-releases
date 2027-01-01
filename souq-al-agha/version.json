@@ -1,30 +1,30 @@
 {
-    "schema":  2,
-    "app_name":  "Souq Al Agha",
-    "app_id":  "com.souq_al_agha.app",
-    "channel":  "stable",
-    "updated_at":  "2026-12-28T20:16:56Z",
-    "tag":  "souq-v5.10",
-    "platforms":  {
-                      "windows":  {
-                                      "latest_version":  "5.10",
-                                      "build_number":  510,
-                                      "release_date":  "2026-12-28",
-                                      "mandatory":  false,
-                                      "minimum_supported_version":  "4.0",
-                                      "download_url":  "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v5.10/SouqAlAgha_v5.10_12-28.exe",
-                                      "file_name":  "SouqAlAgha_v5.10_12-28.exe",
-                                      "sha256":  "8ee20fd79c9a4ac67e2b9cba16417efe06ef2e7b939fd36291902bcd91301621",
-                                      "file_size_bytes":  21493119,
-                                      "release_notes":  null
-                                  },
-                      "android":  {
-                                      "latest_version":  "4.90",
-                                      "build_number":  490,
-                                      "release_date":  "2026-12-14",
-                                      "mandatory":  false,
-                                      "download_url":  "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
-                                      "release_notes":  "إصدار 4.90 لدعم طلبات الأسواق وتحسين عمل المندوب والفواتير."
-                                  }
-                  }
+  "schema": 2,
+  "app_name": "Souq Al Agha",
+  "app_id": "com.souq_al_agha.app",
+  "channel": "stable",
+  "updated_at": "2027-01-01T20:21:07Z",
+  "tag": "souq-v5.12",
+  "platforms": {
+    "windows": {
+      "latest_version": "5.12",
+      "build_number": 512,
+      "release_date": "2027-01-01",
+      "mandatory": false,
+      "minimum_supported_version": "4.0",
+      "download_url": "https://github.com/mmpwhaider-cloud/hsmj-releases/releases/download/souq-v5.12/SouqAlAgha_v5.12_01-01.exe",
+      "file_name": "SouqAlAgha_v5.12_01-01.exe",
+      "sha256": "2f940cca36d1fd15c4b13d00bf23dcbe9f70f605dc2b39de929f52dc06127ceb",
+      "file_size_bytes": 21611177,
+      "release_notes": null
+    },
+    "android": {
+      "latest_version": "4.90",
+      "build_number": 490,
+      "release_date": "2026-12-14",
+      "mandatory": false,
+      "download_url": "https://play.google.com/store/apps/details?id=com.souq_al_agha.app",
+      "release_notes": "إصدار 4.90 لدعم طلبات الأسواق وتحسين عمل المندوب والفواتير."
+    }
+  }
 }
